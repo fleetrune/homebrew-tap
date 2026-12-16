@@ -4,7 +4,7 @@
 plugins and themes of a site, offline and read-only, and checks them against
 known vulnerabilities.
 
-From version 0.1.0:
+Version 0.1.1 or newer:
 
 ```sh
 brew install fleetrune/tap/fleetrune
